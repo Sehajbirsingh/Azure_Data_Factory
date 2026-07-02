@@ -1,0 +1,15 @@
+{
+	"name": "adfinstancetrial",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "514a8a60-47b1-434f-b926-8d10d4d934ed",
+		"tenantId": "b2401fe7-9d7b-4fd9-bd1c-fa6d7d389234"
+	}
+}
